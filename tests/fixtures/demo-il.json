@@ -1,0 +1,1307 @@
+{
+ "region": "IL",
+ "dataMode": "demo",
+ "generatedAt": "2026-12-11T09:11:06+00:00",
+ "note": "DEMO DATA - not a verified PlayStation Plus Extra catalog.",
+ "games": [
+  {
+   "id": "god-of-war",
+   "title": "God of War",
+   "genre": "action",
+   "subgenres": [
+    "adventure"
+   ],
+   "platforms": [
+    "PS4"
+   ],
+   "developer": "Santa Monica Studio",
+   "publisher": "Sony Interactive Entertainment",
+   "releaseDate": "2018-04-20",
+   "region": "IL",
+   "tier": "UNKNOWN",
+   "status": "UNVERIFIED",
+   "confidence": "low",
+   "source": {
+    "name": "Demo seed (general knowledge, not checked against PlayStation)",
+    "evidence": "demo"
+   },
+   "onlineMultiplayer": false,
+   "localMultiplayer": false,
+   "tags": [
+    "story"
+   ],
+   "ageMin": 18,
+   "ageRating": "PEGI 18",
+   "playersMin": 1,
+   "playersMax": 1
+  },
+  {
+   "id": "god-of-war-ragnar-k",
+   "title": "God of War Ragnarök",
+   "genre": "action",
+   "subgenres": [
+    "adventure"
+   ],
+   "platforms": [
+    "PS4",
+    "PS5"
+   ],
+   "developer": "Santa Monica Studio",
+   "publisher": "Sony Interactive Entertainment",
+   "releaseDate": "2022-11-09",
+   "region": "IL",
+   "tier": "UNKNOWN",
+   "status": "UNVERIFIED",
+   "confidence": "low",
+   "source": {
+    "name": "Demo seed (general knowledge, not checked against PlayStation)",
+    "evidence": "demo"
+   },
+   "onlineMultiplayer": false,
+   "localMultiplayer": false,
+   "tags": [
+    "story"
+   ],
+   "ageMin": 18,
+   "ageRating": "PEGI 18",
+   "playersMin": 1,
+   "playersMax": 1
+  },
+  {
+   "id": "horizon-zero-dawn",
+   "title": "Horizon Zero Dawn",
+   "genre": "rpg",
+   "subgenres": [
+    "action"
+   ],
+   "platforms": [
+    "PS4"
+   ],
+   "developer": "Guerrilla Games",
+   "publisher": "Sony Interactive Entertainment",
+   "releaseDate": "2017-02-28",
+   "region": "IL",
+   "tier": "UNKNOWN",
+   "status": "UNVERIFIED",
+   "confidence": "low",
+   "source": {
+    "name": "Demo seed (general knowledge, not checked against PlayStation)",
+    "evidence": "demo"
+   },
+   "onlineMultiplayer": false,
+   "localMultiplayer": false,
+   "tags": [
+    "open-world",
+    "story"
+   ],
+   "ageMin": 16,
+   "ageRating": "PEGI 16",
+   "playersMin": 1,
+   "playersMax": 1
+  },
+  {
+   "id": "horizon-forbidden-west",
+   "title": "Horizon Forbidden West",
+   "genre": "rpg",
+   "subgenres": [
+    "action"
+   ],
+   "platforms": [
+    "PS4",
+    "PS5"
+   ],
+   "developer": "Guerrilla Games",
+   "publisher": "Sony Interactive Entertainment",
+   "releaseDate": "2022-02-18",
+   "region": "IL",
+   "tier": "UNKNOWN",
+   "status": "UNVERIFIED",
+   "confidence": "low",
+   "source": {
+    "name": "Demo seed (general knowledge, not checked against PlayStation)",
+    "evidence": "demo"
+   },
+   "onlineMultiplayer": false,
+   "localMultiplayer": false,
+   "tags": [
+    "open-world",
+    "story"
+   ],
+   "ageMin": 16,
+   "ageRating": "PEGI 16",
+   "playersMin": 1,
+   "playersMax": 1
+  },
+  {
+   "id": "ghost-of-tsushima",
+   "title": "Ghost of Tsushima",
+   "genre": "action",
+   "subgenres": [
+    "adventure"
+   ],
+   "platforms": [
+    "PS4"
+   ],
+   "developer": "Sucker Punch Productions",
+   "publisher": "Sony Interactive Entertainment",
+   "releaseDate": "2020-07-17",
+   "region": "IL",
+   "tier": "UNKNOWN",
+   "status": "UNVERIFIED",
+   "confidence": "low",
+   "source": {
+    "name": "Demo seed (general knowledge, not checked against PlayStation)",
+    "evidence": "demo"
+   },
+   "onlineMultiplayer": false,
+   "localMultiplayer": false,
+   "tags": [
+    "open-world",
+    "story"
+   ],
+   "ageMin": 18,
+   "ageRating": "PEGI 18",
+   "playersMin": 1,
+   "playersMax": 1
+  },
+  {
+   "id": "marvel-s-spider-man",
+   "title": "Marvel's Spider-Man",
+   "genre": "action",
+   "subgenres": [
+    "adventure"
+   ],
+   "platforms": [
+    "PS4"
+   ],
+   "developer": "Insomniac Games",
+   "publisher": "Sony Interactive Entertainment",
+   "releaseDate": "2018-09-07",
+   "region": "IL",
+   "tier": "UNKNOWN",
+   "status": "UNVERIFIED",
+   "confidence": "low",
+   "source": {
+    "name": "Demo seed (general knowledge, not checked against PlayStation)",
+    "evidence": "demo"
+   },
+   "onlineMultiplayer": false,
+   "localMultiplayer": false,
+   "tags": [
+    "open-world",
+    "story"
+   ],
+   "ageMin": 16,
+   "ageRating": "PEGI 16",
+   "playersMin": 1,
+   "playersMax": 1
+  },
+  {
+   "id": "marvel-s-spider-man-miles-morales",
+   "title": "Marvel's Spider-Man: Miles Morales",
+   "genre": "action",
+   "subgenres": [
+    "adventure"
+   ],
+   "platforms": [
+    "PS4",
+    "PS5"
+   ],
+   "developer": "Insomniac Games",
+   "publisher": "Sony Interactive Entertainment",
+   "releaseDate": "2020-11-12",
+   "region": "IL",
+   "tier": "UNKNOWN",
+   "status": "UNVERIFIED",
+   "confidence": "low",
+   "source": {
+    "name": "Demo seed (general knowledge, not checked against PlayStation)",
+    "evidence": "demo"
+   },
+   "onlineMultiplayer": false,
+   "localMultiplayer": false,
+   "tags": [
+    "story"
+   ],
+   "ageMin": 16,
+   "ageRating": "PEGI 16",
+   "playersMin": 1,
+   "playersMax": 1
+  },
+  {
+   "id": "ratchet-and-clank-rift-apart",
+   "title": "Ratchet & Clank: Rift Apart",
+   "genre": "platformer",
+   "subgenres": [
+    "action"
+   ],
+   "platforms": [
+    "PS5"
+   ],
+   "developer": "Insomniac Games",
+   "publisher": "Sony Interactive Entertainment",
+   "releaseDate": "2021-06-11",
+   "region": "IL",
+   "tier": "UNKNOWN",
+   "status": "UNVERIFIED",
+   "confidence": "low",
+   "source": {
+    "name": "Demo seed (general knowledge, not checked against PlayStation)",
+    "evidence": "demo"
+   },
+   "onlineMultiplayer": false,
+   "localMultiplayer": false,
+   "tags": [
+    "story"
+   ],
+   "ageMin": 7,
+   "ageRating": "PEGI 7",
+   "playersMin": 1,
+   "playersMax": 1
+  },
+  {
+   "id": "returnal",
+   "title": "Returnal",
+   "genre": "action",
+   "subgenres": [
+    "roguelite",
+    "shooter"
+   ],
+   "platforms": [
+    "PS5"
+   ],
+   "developer": "Housemarque",
+   "publisher": "Sony Interactive Entertainment",
+   "releaseDate": "2021-04-30",
+   "region": "IL",
+   "tier": "UNKNOWN",
+   "status": "UNVERIFIED",
+   "confidence": "low",
+   "source": {
+    "name": "Demo seed (general knowledge, not checked against PlayStation)",
+    "evidence": "demo"
+   },
+   "onlineMultiplayer": false,
+   "localMultiplayer": false,
+   "tags": [],
+   "ageMin": 18,
+   "ageRating": "PEGI 18",
+   "playersMin": 1,
+   "playersMax": 1
+  },
+  {
+   "id": "astro-s-playroom",
+   "title": "Astro's Playroom",
+   "genre": "platformer",
+   "subgenres": [
+    "family"
+   ],
+   "platforms": [
+    "PS5"
+   ],
+   "developer": "Team Asobi",
+   "publisher": "Sony Interactive Entertainment",
+   "releaseDate": "2020-11-12",
+   "region": "IL",
+   "tier": "UNKNOWN",
+   "status": "UNVERIFIED",
+   "confidence": "low",
+   "source": {
+    "name": "Demo seed (general knowledge, not checked against PlayStation)",
+    "evidence": "demo"
+   },
+   "onlineMultiplayer": false,
+   "localMultiplayer": false,
+   "tags": [
+    "short"
+   ],
+   "ageMin": 3,
+   "ageRating": "PEGI 3",
+   "playersMin": 1,
+   "playersMax": 1
+  },
+  {
+   "id": "sackboy-a-big-adventure",
+   "title": "Sackboy: A Big Adventure",
+   "genre": "platformer",
+   "subgenres": [
+    "family"
+   ],
+   "platforms": [
+    "PS4",
+    "PS5"
+   ],
+   "developer": "Sumo Digital",
+   "publisher": "Sony Interactive Entertainment",
+   "releaseDate": "2020-11-12",
+   "region": "IL",
+   "tier": "UNKNOWN",
+   "status": "UNVERIFIED",
+   "confidence": "low",
+   "source": {
+    "name": "Demo seed (general knowledge, not checked against PlayStation)",
+    "evidence": "demo"
+   },
+   "onlineMultiplayer": true,
+   "localMultiplayer": true,
+   "tags": [
+    "co-op"
+   ],
+   "ageMin": 3,
+   "ageRating": "PEGI 3",
+   "playersMin": 1,
+   "playersMax": 4
+  },
+  {
+   "id": "gran-turismo-7",
+   "title": "Gran Turismo 7",
+   "genre": "racing",
+   "subgenres": [
+    "simulation"
+   ],
+   "platforms": [
+    "PS4",
+    "PS5"
+   ],
+   "developer": "Polyphony Digital",
+   "publisher": "Sony Interactive Entertainment",
+   "releaseDate": "2022-03-04",
+   "region": "IL",
+   "tier": "UNKNOWN",
+   "status": "UNVERIFIED",
+   "confidence": "low",
+   "source": {
+    "name": "Demo seed (general knowledge, not checked against PlayStation)",
+    "evidence": "demo"
+   },
+   "onlineMultiplayer": true,
+   "localMultiplayer": null,
+   "tags": [],
+   "ageMin": 3,
+   "ageRating": "PEGI 3",
+   "playersMin": 1,
+   "playersMax": 1
+  },
+  {
+   "id": "uncharted-4-a-thief-s-end",
+   "title": "Uncharted 4: A Thief's End",
+   "genre": "adventure",
+   "subgenres": [
+    "action"
+   ],
+   "platforms": [
+    "PS4"
+   ],
+   "developer": "Naughty Dog",
+   "publisher": "Sony Interactive Entertainment",
+   "releaseDate": "2016-05-10",
+   "region": "IL",
+   "tier": "UNKNOWN",
+   "status": "UNVERIFIED",
+   "confidence": "low",
+   "source": {
+    "name": "Demo seed (general knowledge, not checked against PlayStation)",
+    "evidence": "demo"
+   },
+   "onlineMultiplayer": true,
+   "localMultiplayer": false,
+   "tags": [
+    "story"
+   ],
+   "ageMin": 16,
+   "ageRating": "PEGI 16",
+   "playersMin": 1,
+   "playersMax": 1
+  },
+  {
+   "id": "the-last-of-us-part-i",
+   "title": "The Last of Us Part I",
+   "genre": "action",
+   "subgenres": [
+    "adventure",
+    "survival"
+   ],
+   "platforms": [
+    "PS5"
+   ],
+   "developer": "Naughty Dog",
+   "publisher": "Sony Interactive Entertainment",
+   "releaseDate": "2022-09-02",
+   "region": "IL",
+   "tier": "UNKNOWN",
+   "status": "UNVERIFIED",
+   "confidence": "low",
+   "source": {
+    "name": "Demo seed (general knowledge, not checked against PlayStation)",
+    "evidence": "demo"
+   },
+   "onlineMultiplayer": false,
+   "localMultiplayer": false,
+   "tags": [
+    "story"
+   ],
+   "ageMin": 18,
+   "ageRating": "PEGI 18",
+   "playersMin": 1,
+   "playersMax": 1
+  },
+  {
+   "id": "death-stranding",
+   "title": "Death Stranding",
+   "genre": "adventure",
+   "subgenres": [
+    "action"
+   ],
+   "platforms": [
+    "PS4"
+   ],
+   "developer": "Kojima Productions",
+   "publisher": "Sony Interactive Entertainment",
+   "releaseDate": "2019-11-08",
+   "region": "IL",
+   "tier": "UNKNOWN",
+   "status": "UNVERIFIED",
+   "confidence": "low",
+   "source": {
+    "name": "Demo seed (general knowledge, not checked against PlayStation)",
+    "evidence": "demo"
+   },
+   "onlineMultiplayer": null,
+   "localMultiplayer": null,
+   "tags": [
+    "open-world",
+    "story"
+   ],
+   "ageMin": 18,
+   "ageRating": "PEGI 18",
+   "playersMin": 1,
+   "playersMax": 1
+  },
+  {
+   "id": "detroit-become-human",
+   "title": "Detroit: Become Human",
+   "genre": "adventure",
+   "subgenres": [
+    "story"
+   ],
+   "platforms": [
+    "PS4"
+   ],
+   "developer": "Quantic Dream",
+   "publisher": "Sony Interactive Entertainment",
+   "releaseDate": "2018-05-25",
+   "region": "IL",
+   "tier": "UNKNOWN",
+   "status": "UNVERIFIED",
+   "confidence": "low",
+   "source": {
+    "name": "Demo seed (general knowledge, not checked against PlayStation)",
+    "evidence": "demo"
+   },
+   "onlineMultiplayer": false,
+   "localMultiplayer": false,
+   "tags": [
+    "story"
+   ],
+   "ageMin": 18,
+   "ageRating": "PEGI 18",
+   "playersMin": 1,
+   "playersMax": 1
+  },
+  {
+   "id": "control",
+   "title": "Control",
+   "genre": "action",
+   "subgenres": [
+    "adventure"
+   ],
+   "platforms": [
+    "PS4"
+   ],
+   "developer": "Remedy Entertainment",
+   "publisher": "505 Games",
+   "releaseDate": "2019-08-27",
+   "region": "IL",
+   "tier": "UNKNOWN",
+   "status": "UNVERIFIED",
+   "confidence": "low",
+   "source": {
+    "name": "Demo seed (general knowledge, not checked against PlayStation)",
+    "evidence": "demo"
+   },
+   "onlineMultiplayer": false,
+   "localMultiplayer": false,
+   "tags": [
+    "story"
+   ],
+   "ageMin": 16,
+   "ageRating": "PEGI 16",
+   "playersMin": 1,
+   "playersMax": 1
+  },
+  {
+   "id": "alan-wake-2",
+   "title": "Alan Wake 2",
+   "genre": "horror",
+   "subgenres": [
+    "adventure"
+   ],
+   "platforms": [
+    "PS5"
+   ],
+   "developer": "Remedy Entertainment",
+   "publisher": "Epic Games Publishing",
+   "releaseDate": "2023-10-27",
+   "region": "IL",
+   "tier": "UNKNOWN",
+   "status": "UNVERIFIED",
+   "confidence": "low",
+   "source": {
+    "name": "Demo seed (general knowledge, not checked against PlayStation)",
+    "evidence": "demo"
+   },
+   "onlineMultiplayer": false,
+   "localMultiplayer": false,
+   "tags": [
+    "story"
+   ],
+   "ageMin": 18,
+   "ageRating": "PEGI 18",
+   "playersMin": 1,
+   "playersMax": 1
+  },
+  {
+   "id": "baldur-s-gate-3",
+   "title": "Baldur's Gate 3",
+   "genre": "rpg",
+   "subgenres": [
+    "strategy"
+   ],
+   "platforms": [
+    "PS5"
+   ],
+   "developer": "Larian Studios",
+   "publisher": "Larian Studios",
+   "releaseDate": "2023-09-06",
+   "region": "IL",
+   "tier": "UNKNOWN",
+   "status": "UNVERIFIED",
+   "confidence": "low",
+   "source": {
+    "name": "Demo seed (general knowledge, not checked against PlayStation)",
+    "evidence": "demo"
+   },
+   "onlineMultiplayer": true,
+   "localMultiplayer": true,
+   "tags": [
+    "co-op",
+    "story"
+   ],
+   "ageMin": 18,
+   "ageRating": "PEGI 18",
+   "playersMin": 1,
+   "playersMax": 4
+  },
+  {
+   "id": "hades",
+   "title": "Hades",
+   "genre": "action",
+   "subgenres": [
+    "roguelite",
+    "indie"
+   ],
+   "platforms": [
+    "PS4",
+    "PS5"
+   ],
+   "developer": "Supergiant Games",
+   "publisher": "Supergiant Games",
+   "releaseDate": "2020-09-17",
+   "region": "IL",
+   "tier": "UNKNOWN",
+   "status": "UNVERIFIED",
+   "confidence": "low",
+   "source": {
+    "name": "Demo seed (general knowledge, not checked against PlayStation)",
+    "evidence": "demo"
+   },
+   "onlineMultiplayer": false,
+   "localMultiplayer": false,
+   "tags": [
+    "indie"
+   ],
+   "ageMin": 12,
+   "ageRating": "PEGI 12",
+   "playersMin": 1,
+   "playersMax": 1
+  },
+  {
+   "id": "celeste",
+   "title": "Celeste",
+   "genre": "platformer",
+   "subgenres": [
+    "indie"
+   ],
+   "platforms": [
+    "PS4"
+   ],
+   "developer": "Maddy Makes Games",
+   "publisher": "Maddy Makes Games",
+   "releaseDate": "2018-01-25",
+   "region": "IL",
+   "tier": "UNKNOWN",
+   "status": "UNVERIFIED",
+   "confidence": "low",
+   "source": {
+    "name": "Demo seed (general knowledge, not checked against PlayStation)",
+    "evidence": "demo"
+   },
+   "onlineMultiplayer": false,
+   "localMultiplayer": false,
+   "tags": [
+    "indie",
+    "hidden-gem"
+   ],
+   "playersMin": 1,
+   "playersMax": 1
+  },
+  {
+   "id": "hollow-knight",
+   "title": "Hollow Knight",
+   "genre": "platformer",
+   "subgenres": [
+    "metroidvania",
+    "indie"
+   ],
+   "platforms": [
+    "PS4"
+   ],
+   "developer": "Team Cherry",
+   "publisher": "Team Cherry",
+   "releaseDate": "2017-02-24",
+   "region": "IL",
+   "tier": "UNKNOWN",
+   "status": "UNVERIFIED",
+   "confidence": "low",
+   "source": {
+    "name": "Demo seed (general knowledge, not checked against PlayStation)",
+    "evidence": "demo"
+   },
+   "onlineMultiplayer": false,
+   "localMultiplayer": false,
+   "tags": [
+    "indie",
+    "hidden-gem"
+   ],
+   "playersMin": 1,
+   "playersMax": 1
+  },
+  {
+   "id": "cuphead",
+   "title": "Cuphead",
+   "genre": "platformer",
+   "subgenres": [
+    "action",
+    "indie"
+   ],
+   "platforms": [
+    "PS4"
+   ],
+   "developer": "Studio MDHR",
+   "publisher": "Studio MDHR",
+   "releaseDate": "2017-09-29",
+   "region": "IL",
+   "tier": "UNKNOWN",
+   "status": "UNVERIFIED",
+   "confidence": "low",
+   "source": {
+    "name": "Demo seed (general knowledge, not checked against PlayStation)",
+    "evidence": "demo"
+   },
+   "onlineMultiplayer": false,
+   "localMultiplayer": true,
+   "tags": [
+    "indie",
+    "co-op"
+   ],
+   "playersMin": 1,
+   "playersMax": 2
+  },
+  {
+   "id": "stray",
+   "title": "Stray",
+   "genre": "adventure",
+   "subgenres": [
+    "indie"
+   ],
+   "platforms": [
+    "PS4",
+    "PS5"
+   ],
+   "developer": "BlueTwelve Studio",
+   "publisher": "Annapurna Interactive",
+   "releaseDate": "2022-07-19",
+   "region": "IL",
+   "tier": "UNKNOWN",
+   "status": "UNVERIFIED",
+   "confidence": "low",
+   "source": {
+    "name": "Demo seed (general knowledge, not checked against PlayStation)",
+    "evidence": "demo"
+   },
+   "onlineMultiplayer": false,
+   "localMultiplayer": false,
+   "tags": [
+    "indie",
+    "short",
+    "story"
+   ],
+   "playersMin": 1,
+   "playersMax": 1
+  },
+  {
+   "id": "it-takes-two",
+   "title": "It Takes Two",
+   "genre": "adventure",
+   "subgenres": [
+    "platformer",
+    "co-op"
+   ],
+   "platforms": [
+    "PS4",
+    "PS5"
+   ],
+   "developer": "Hazelight Studios",
+   "publisher": "Electronic Arts",
+   "releaseDate": "2021-03-26",
+   "region": "IL",
+   "tier": "UNKNOWN",
+   "status": "UNVERIFIED",
+   "confidence": "low",
+   "source": {
+    "name": "Demo seed (general knowledge, not checked against PlayStation)",
+    "evidence": "demo"
+   },
+   "onlineMultiplayer": true,
+   "localMultiplayer": true,
+   "tags": [
+    "co-op",
+    "story"
+   ],
+   "ageMin": 12,
+   "ageRating": "PEGI 12",
+   "playersMin": 2,
+   "playersMax": 2
+  },
+  {
+   "id": "overcooked-2",
+   "title": "Overcooked! 2",
+   "genre": "family",
+   "subgenres": [
+    "simulation",
+    "party"
+   ],
+   "platforms": [
+    "PS4"
+   ],
+   "developer": "Ghost Town Games",
+   "publisher": "Team17",
+   "releaseDate": "2018-08-07",
+   "region": "IL",
+   "tier": "UNKNOWN",
+   "status": "UNVERIFIED",
+   "confidence": "low",
+   "source": {
+    "name": "Demo seed (general knowledge, not checked against PlayStation)",
+    "evidence": "demo"
+   },
+   "onlineMultiplayer": true,
+   "localMultiplayer": true,
+   "tags": [
+    "co-op"
+   ],
+   "ageMin": 3,
+   "ageRating": "PEGI 3",
+   "playersMin": 1,
+   "playersMax": 4
+  },
+  {
+   "id": "unravel-two",
+   "title": "Unravel Two",
+   "genre": "platformer",
+   "subgenres": [
+    "puzzle",
+    "family"
+   ],
+   "platforms": [
+    "PS4"
+   ],
+   "developer": "Coldwood Interactive",
+   "publisher": "Electronic Arts",
+   "releaseDate": "2018-06-09",
+   "region": "IL",
+   "tier": "UNKNOWN",
+   "status": "UNVERIFIED",
+   "confidence": "low",
+   "source": {
+    "name": "Demo seed (general knowledge, not checked against PlayStation)",
+    "evidence": "demo"
+   },
+   "onlineMultiplayer": false,
+   "localMultiplayer": true,
+   "tags": [
+    "co-op",
+    "short"
+   ],
+   "playersMin": 1,
+   "playersMax": 2
+  },
+  {
+   "id": "resident-evil-village",
+   "title": "Resident Evil Village",
+   "genre": "horror",
+   "subgenres": [
+    "action"
+   ],
+   "platforms": [
+    "PS4",
+    "PS5"
+   ],
+   "developer": "Capcom",
+   "publisher": "Capcom",
+   "releaseDate": "2021-05-07",
+   "region": "IL",
+   "tier": "UNKNOWN",
+   "status": "UNVERIFIED",
+   "confidence": "low",
+   "source": {
+    "name": "Demo seed (general knowledge, not checked against PlayStation)",
+    "evidence": "demo"
+   },
+   "onlineMultiplayer": false,
+   "localMultiplayer": false,
+   "tags": [
+    "story"
+   ],
+   "ageMin": 18,
+   "ageRating": "PEGI 18",
+   "playersMin": 1,
+   "playersMax": 1
+  },
+  {
+   "id": "resident-evil-4",
+   "title": "Resident Evil 4",
+   "genre": "horror",
+   "subgenres": [
+    "action"
+   ],
+   "platforms": [
+    "PS4",
+    "PS5"
+   ],
+   "developer": "Capcom",
+   "publisher": "Capcom",
+   "releaseDate": "2023-03-24",
+   "region": "IL",
+   "tier": "UNKNOWN",
+   "status": "UNVERIFIED",
+   "confidence": "low",
+   "source": {
+    "name": "Demo seed (general knowledge, not checked against PlayStation)",
+    "evidence": "demo"
+   },
+   "onlineMultiplayer": false,
+   "localMultiplayer": false,
+   "tags": [
+    "story"
+   ],
+   "ageMin": 18,
+   "ageRating": "PEGI 18",
+   "playersMin": 1,
+   "playersMax": 1
+  },
+  {
+   "id": "dishonored-2",
+   "title": "Dishonored 2",
+   "genre": "action",
+   "subgenres": [
+    "adventure"
+   ],
+   "platforms": [
+    "PS4"
+   ],
+   "developer": "Arkane Studios",
+   "publisher": "Bethesda Softworks",
+   "releaseDate": "2016-11-11",
+   "region": "IL",
+   "tier": "UNKNOWN",
+   "status": "UNVERIFIED",
+   "confidence": "low",
+   "source": {
+    "name": "Demo seed (general knowledge, not checked against PlayStation)",
+    "evidence": "demo"
+   },
+   "onlineMultiplayer": false,
+   "localMultiplayer": false,
+   "tags": [
+    "story"
+   ],
+   "ageMin": 18,
+   "ageRating": "PEGI 18",
+   "playersMin": 1,
+   "playersMax": 1
+  },
+  {
+   "id": "fallout-4",
+   "title": "Fallout 4",
+   "genre": "rpg",
+   "subgenres": [
+    "action"
+   ],
+   "platforms": [
+    "PS4"
+   ],
+   "developer": "Bethesda Game Studios",
+   "publisher": "Bethesda Softworks",
+   "releaseDate": "2015-11-10",
+   "region": "IL",
+   "tier": "UNKNOWN",
+   "status": "UNVERIFIED",
+   "confidence": "low",
+   "source": {
+    "name": "Demo seed (general knowledge, not checked against PlayStation)",
+    "evidence": "demo"
+   },
+   "onlineMultiplayer": false,
+   "localMultiplayer": false,
+   "tags": [
+    "open-world"
+   ],
+   "ageMin": 18,
+   "ageRating": "PEGI 18",
+   "playersMin": 1,
+   "playersMax": 1
+  },
+  {
+   "id": "the-witcher-3-wild-hunt",
+   "title": "The Witcher 3: Wild Hunt",
+   "genre": "rpg",
+   "subgenres": [
+    "action"
+   ],
+   "platforms": [
+    "PS4",
+    "PS5"
+   ],
+   "developer": "CD Projekt Red",
+   "publisher": "CD Projekt",
+   "releaseDate": "2015-05-19",
+   "region": "IL",
+   "tier": "UNKNOWN",
+   "status": "UNVERIFIED",
+   "confidence": "low",
+   "source": {
+    "name": "Demo seed (general knowledge, not checked against PlayStation)",
+    "evidence": "demo"
+   },
+   "onlineMultiplayer": false,
+   "localMultiplayer": false,
+   "tags": [
+    "open-world",
+    "story"
+   ],
+   "ageMin": 18,
+   "ageRating": "PEGI 18",
+   "playersMin": 1,
+   "playersMax": 1
+  },
+  {
+   "id": "a-plague-tale-innocence",
+   "title": "A Plague Tale: Innocence",
+   "genre": "adventure",
+   "subgenres": [
+    "stealth"
+   ],
+   "platforms": [
+    "PS4"
+   ],
+   "developer": "Asobo Studio",
+   "publisher": "Focus Entertainment",
+   "releaseDate": "2019-05-14",
+   "region": "IL",
+   "tier": "UNKNOWN",
+   "status": "UNVERIFIED",
+   "confidence": "low",
+   "source": {
+    "name": "Demo seed (general knowledge, not checked against PlayStation)",
+    "evidence": "demo"
+   },
+   "onlineMultiplayer": false,
+   "localMultiplayer": false,
+   "tags": [
+    "story"
+   ],
+   "ageMin": 16,
+   "ageRating": "PEGI 16",
+   "playersMin": 1,
+   "playersMax": 1
+  },
+  {
+   "id": "tetris-effect-connected",
+   "title": "Tetris Effect: Connected",
+   "genre": "puzzle",
+   "subgenres": [
+    "family"
+   ],
+   "platforms": [
+    "PS4",
+    "PS5"
+   ],
+   "developer": "Monstars / Resonair",
+   "publisher": "Enhance",
+   "releaseDate": "2020-11-10",
+   "region": "IL",
+   "tier": "UNKNOWN",
+   "status": "UNVERIFIED",
+   "confidence": "low",
+   "source": {
+    "name": "Demo seed (general knowledge, not checked against PlayStation)",
+    "evidence": "demo"
+   },
+   "onlineMultiplayer": true,
+   "localMultiplayer": true,
+   "tags": [
+    "co-op"
+   ],
+   "playersMin": 1,
+   "playersMax": 4
+  },
+  {
+   "id": "the-witness",
+   "title": "The Witness",
+   "genre": "puzzle",
+   "subgenres": [
+    "indie"
+   ],
+   "platforms": [
+    "PS4"
+   ],
+   "developer": "Thekla, Inc.",
+   "publisher": "Thekla, Inc.",
+   "releaseDate": "2016-01-26",
+   "region": "IL",
+   "tier": "UNKNOWN",
+   "status": "UNVERIFIED",
+   "confidence": "low",
+   "source": {
+    "name": "Demo seed (general knowledge, not checked against PlayStation)",
+    "evidence": "demo"
+   },
+   "onlineMultiplayer": false,
+   "localMultiplayer": false,
+   "tags": [
+    "indie"
+   ],
+   "playersMin": 1,
+   "playersMax": 1
+  },
+  {
+   "id": "little-nightmares",
+   "title": "Little Nightmares",
+   "genre": "horror",
+   "subgenres": [
+    "platformer",
+    "puzzle"
+   ],
+   "platforms": [
+    "PS4"
+   ],
+   "developer": "Tarsier Studios",
+   "publisher": "Bandai Namco Entertainment",
+   "releaseDate": "2017-04-28",
+   "region": "IL",
+   "tier": "UNKNOWN",
+   "status": "UNVERIFIED",
+   "confidence": "low",
+   "source": {
+    "name": "Demo seed (general knowledge, not checked against PlayStation)",
+    "evidence": "demo"
+   },
+   "onlineMultiplayer": false,
+   "localMultiplayer": false,
+   "tags": [
+    "short",
+    "story"
+   ],
+   "playersMin": 1,
+   "playersMax": 1
+  },
+  {
+   "id": "the-pathless",
+   "title": "The Pathless",
+   "genre": "adventure",
+   "subgenres": [
+    "indie"
+   ],
+   "platforms": [
+    "PS4",
+    "PS5"
+   ],
+   "developer": "Giant Squid",
+   "publisher": "Annapurna Interactive",
+   "releaseDate": "2020-11-12",
+   "region": "IL",
+   "tier": "UNKNOWN",
+   "status": "UNVERIFIED",
+   "confidence": "low",
+   "source": {
+    "name": "Demo seed (general knowledge, not checked against PlayStation)",
+    "evidence": "demo"
+   },
+   "onlineMultiplayer": false,
+   "localMultiplayer": false,
+   "tags": [
+    "indie",
+    "hidden-gem"
+   ],
+   "playersMin": 1,
+   "playersMax": 1
+  },
+  {
+   "id": "ea-sports-fc-24",
+   "title": "EA Sports FC 24",
+   "genre": "sports",
+   "subgenres": [
+    "football"
+   ],
+   "platforms": [
+    "PS4",
+    "PS5"
+   ],
+   "developer": "EA Vancouver / EA Romania",
+   "publisher": "Electronic Arts",
+   "releaseDate": "2023-09-29",
+   "region": "IL",
+   "tier": "UNKNOWN",
+   "status": "UNVERIFIED",
+   "confidence": "low",
+   "source": {
+    "name": "Demo seed (general knowledge, not checked against PlayStation)",
+    "evidence": "demo"
+   },
+   "onlineMultiplayer": true,
+   "localMultiplayer": true,
+   "tags": [],
+   "ageMin": 3,
+   "ageRating": "PEGI 3",
+   "playersMin": 1,
+   "playersMax": 22
+  },
+  {
+   "id": "sid-meier-s-civilization-vi",
+   "title": "Sid Meier's Civilization VI",
+   "genre": "strategy",
+   "subgenres": [
+    "simulation"
+   ],
+   "platforms": [
+    "PS4"
+   ],
+   "developer": "Firaxis Games",
+   "publisher": "2K",
+   "releaseDate": "2019-11-22",
+   "region": "IL",
+   "tier": "UNKNOWN",
+   "status": "UNVERIFIED",
+   "confidence": "low",
+   "source": {
+    "name": "Demo seed (general knowledge, not checked against PlayStation)",
+    "evidence": "demo"
+   },
+   "onlineMultiplayer": true,
+   "localMultiplayer": null,
+   "tags": [],
+   "playersMin": 1
+  },
+  {
+   "id": "cities-skylines-playstation-4-edition",
+   "title": "Cities: Skylines - PlayStation 4 Edition",
+   "genre": "simulation",
+   "subgenres": [
+    "strategy"
+   ],
+   "platforms": [
+    "PS4"
+   ],
+   "developer": "Colossal Order",
+   "publisher": "Paradox Interactive",
+   "releaseDate": "2017-08-15",
+   "region": "IL",
+   "tier": "UNKNOWN",
+   "status": "UNVERIFIED",
+   "confidence": "low",
+   "source": {
+    "name": "Demo seed (general knowledge, not checked against PlayStation)",
+    "evidence": "demo"
+   },
+   "onlineMultiplayer": false,
+   "localMultiplayer": false,
+   "tags": [],
+   "playersMin": 1,
+   "playersMax": 1
+  },
+  {
+   "id": "farming-simulator-22",
+   "title": "Farming Simulator 22",
+   "genre": "simulation",
+   "subgenres": [
+    "family"
+   ],
+   "platforms": [
+    "PS4",
+    "PS5"
+   ],
+   "developer": "GIANTS Software",
+   "publisher": "GIANTS Software",
+   "releaseDate": "2021-11-22",
+   "region": "IL",
+   "tier": "UNKNOWN",
+   "status": "UNVERIFIED",
+   "confidence": "low",
+   "source": {
+    "name": "Demo seed (general knowledge, not checked against PlayStation)",
+    "evidence": "demo"
+   },
+   "onlineMultiplayer": true,
+   "localMultiplayer": null,
+   "tags": [],
+   "playersMin": 1
+  },
+  {
+   "id": "need-for-speed-heat",
+   "title": "Need for Speed Heat",
+   "genre": "racing",
+   "subgenres": [
+    "action"
+   ],
+   "platforms": [
+    "PS4"
+   ],
+   "developer": "Ghost Games",
+   "publisher": "Electronic Arts",
+   "releaseDate": "2019-11-08",
+   "region": "IL",
+   "tier": "UNKNOWN",
+   "status": "UNVERIFIED",
+   "confidence": "low",
+   "source": {
+    "name": "Demo seed (general knowledge, not checked against PlayStation)",
+    "evidence": "demo"
+   },
+   "onlineMultiplayer": true,
+   "localMultiplayer": null,
+   "tags": [],
+   "playersMin": 1
+  }
+ ]
+}

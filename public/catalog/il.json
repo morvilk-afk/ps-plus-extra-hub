@@ -1,0 +1,835 @@
+{
+ "region": "IL",
+ "dataMode": "imported",
+ "generatedAt": "2026-12-11T09:11:06+00:00",
+ "note": "Games announced in official PlayStation Blog Game Catalog posts (Aug-Dec 2026). Not verified for Israel.",
+ "games": [
+  {
+   "id": "astro-bot",
+   "title": "Astro Bot",
+   "genre": "platformer",
+   "subgenres": [],
+   "platforms": [
+    "PS5"
+   ],
+   "region": "IL",
+   "tier": "EXTRA",
+   "status": "ANNOUNCED_NOT_VERIFIED",
+   "confidence": "medium",
+   "source": {
+    "name": "PlayStation Blog - Game Catalog for December 2026",
+    "url": "https://blog.playstation.com/2026/12/09/playstation-plus-game-catalog-for-december-astro-bot-mass-effect-legendary-edition-dynasty-warriors-origins-and-more/",
+    "evidence": "announcement"
+   },
+   "description": "Listed in the official PlayStation Blog post of 2026-12-09 for the December Game Catalog (Extra and Premium). Availability date in the post: 2026-12-15 (no regional exception stated). The post states that lineups may differ by region, so availability in Israel is not confirmed.",
+   "descriptionHe": "מופיע בפוסט הרשמי של PlayStation Blog מ-2026-12-09 על קטלוג המשחקים בדצמבר (Extra ו-Premium). תאריך הזמינות בפוסט: 2026-12-15 (ללא חריגה אזורית בהודעה). הפוסט מציין שהרשימה עשויה להשתנות בין אזורים, ולכן הזמינות בישראל לא אושרה.",
+   "tags": [],
+   "addedAt": "2026-12-15"
+  },
+  {
+   "id": "mass-effect-legendary-edition",
+   "title": "Mass Effect Legendary Edition",
+   "genre": "rpg",
+   "subgenres": [],
+   "platforms": [
+    "PS4"
+   ],
+   "region": "IL",
+   "tier": "EXTRA",
+   "status": "ANNOUNCED_NOT_VERIFIED",
+   "confidence": "medium",
+   "source": {
+    "name": "PlayStation Blog - Game Catalog for December 2026",
+    "url": "https://blog.playstation.com/2026/12/09/playstation-plus-game-catalog-for-december-astro-bot-mass-effect-legendary-edition-dynasty-warriors-origins-and-more/",
+    "evidence": "announcement"
+   },
+   "description": "Listed in the official PlayStation Blog post of 2026-12-09 for the December Game Catalog (Extra and Premium). Availability date in the post: 2026-12-15 (no regional exception stated). The post states that lineups may differ by region, so availability in Israel is not confirmed.",
+   "descriptionHe": "מופיע בפוסט הרשמי של PlayStation Blog מ-2026-12-09 על קטלוג המשחקים בדצמבר (Extra ו-Premium). תאריך הזמינות בפוסט: 2026-12-15 (ללא חריגה אזורית בהודעה). הפוסט מציין שהרשימה עשויה להשתנות בין אזורים, ולכן הזמינות בישראל לא אושרה.",
+   "tags": [],
+   "addedAt": "2026-12-15"
+  },
+  {
+   "id": "dynasty-warriors-origins",
+   "title": "Dynasty Warriors: Origins",
+   "genre": "action",
+   "subgenres": [],
+   "platforms": [
+    "PS5"
+   ],
+   "region": "IL",
+   "tier": "EXTRA",
+   "status": "ANNOUNCED_NOT_VERIFIED",
+   "confidence": "medium",
+   "source": {
+    "name": "PlayStation Blog - Game Catalog for December 2026",
+    "url": "https://blog.playstation.com/2026/12/09/playstation-plus-game-catalog-for-december-astro-bot-mass-effect-legendary-edition-dynasty-warriors-origins-and-more/",
+    "evidence": "announcement"
+   },
+   "description": "Listed in the official PlayStation Blog post of 2026-12-09 for the December Game Catalog (Extra and Premium). Availability date in the post: 2026-12-15 (no regional exception stated). The post states that lineups may differ by region, so availability in Israel is not confirmed.",
+   "descriptionHe": "מופיע בפוסט הרשמי של PlayStation Blog מ-2026-12-09 על קטלוג המשחקים בדצמבר (Extra ו-Premium). תאריך הזמינות בפוסט: 2026-12-15 (ללא חריגה אזורית בהודעה). הפוסט מציין שהרשימה עשויה להשתנות בין אזורים, ולכן הזמינות בישראל לא אושרה.",
+   "tags": [],
+   "addedAt": "2026-12-15"
+  },
+  {
+   "id": "lego-party",
+   "title": "LEGO Party!",
+   "genre": "family",
+   "subgenres": [],
+   "platforms": [
+    "PS5",
+    "PS4"
+   ],
+   "region": "IL",
+   "tier": "EXTRA",
+   "status": "ANNOUNCED_NOT_VERIFIED",
+   "confidence": "medium",
+   "source": {
+    "name": "PlayStation Blog - Game Catalog for December 2026",
+    "url": "https://blog.playstation.com/2026/12/09/playstation-plus-game-catalog-for-december-astro-bot-mass-effect-legendary-edition-dynasty-warriors-origins-and-more/",
+    "evidence": "announcement"
+   },
+   "description": "Listed in the official PlayStation Blog post of 2026-12-09 for the December Game Catalog (Extra and Premium). Availability date in the post: 2026-12-22 in the US, UK and Japan only; Israel is not mentioned. The post states that lineups may differ by region, so availability in Israel is not confirmed.",
+   "descriptionHe": "מופיע בפוסט הרשמי של PlayStation Blog מ-2026-12-09 על קטלוג המשחקים בדצמבר (Extra ו-Premium). תאריך הזמינות בפוסט: 2026-12-22 בארה\"ב, בריטניה ויפן בלבד; ישראל לא מוזכרת. הפוסט מציין שהרשימה עשויה להשתנות בין אזורים, ולכן הזמינות בישראל לא אושרה.",
+   "tags": []
+  },
+  {
+   "id": "marvel-cosmic-invasion",
+   "title": "Marvel Cosmic Invasion",
+   "genre": "action",
+   "subgenres": [],
+   "platforms": [
+    "PS5",
+    "PS4"
+   ],
+   "region": "IL",
+   "tier": "EXTRA",
+   "status": "ANNOUNCED_NOT_VERIFIED",
+   "confidence": "medium",
+   "source": {
+    "name": "PlayStation Blog - Game Catalog for December 2026",
+    "url": "https://blog.playstation.com/2026/12/09/playstation-plus-game-catalog-for-december-astro-bot-mass-effect-legendary-edition-dynasty-warriors-origins-and-more/",
+    "evidence": "announcement"
+   },
+   "description": "Listed in the official PlayStation Blog post of 2026-12-09 for the December Game Catalog (Extra and Premium). Availability date in the post: 2026-12-22 in the US, UK and Japan only; Israel is not mentioned. The post states that lineups may differ by region, so availability in Israel is not confirmed.",
+   "descriptionHe": "מופיע בפוסט הרשמי של PlayStation Blog מ-2026-12-09 על קטלוג המשחקים בדצמבר (Extra ו-Premium). תאריך הזמינות בפוסט: 2026-12-22 בארה\"ב, בריטניה ויפן בלבד; ישראל לא מוזכרת. הפוסט מציין שהרשימה עשויה להשתנות בין אזורים, ולכן הזמינות בישראל לא אושרה.",
+   "tags": []
+  },
+  {
+   "id": "the-alters",
+   "title": "The Alters",
+   "genre": "adventure",
+   "subgenres": [],
+   "platforms": [
+    "PS5"
+   ],
+   "region": "IL",
+   "tier": "EXTRA",
+   "status": "ANNOUNCED_NOT_VERIFIED",
+   "confidence": "medium",
+   "source": {
+    "name": "PlayStation Blog - Game Catalog for December 2026",
+    "url": "https://blog.playstation.com/2026/12/09/playstation-plus-game-catalog-for-december-astro-bot-mass-effect-legendary-edition-dynasty-warriors-origins-and-more/",
+    "evidence": "announcement"
+   },
+   "description": "Listed in the official PlayStation Blog post of 2026-12-09 for the December Game Catalog (Extra and Premium). Availability date in the post: 2026-12-09 in the US and UK (Japan a day later); Israel is not mentioned. The post states that lineups may differ by region, so availability in Israel is not confirmed.",
+   "descriptionHe": "מופיע בפוסט הרשמי של PlayStation Blog מ-2026-12-09 על קטלוג המשחקים בדצמבר (Extra ו-Premium). תאריך הזמינות בפוסט: 2026-12-09 בארה\"ב ובבריטניה (ביפן יום אחרי); ישראל לא מוזכרת. הפוסט מציין שהרשימה עשויה להשתנות בין אזורים, ולכן הזמינות בישראל לא אושרה.",
+   "tags": []
+  },
+  {
+   "id": "tales-of-the-shire-a-the-lord-of-the-rings-game",
+   "title": "Tales of the Shire: A The Lord of the Rings Game",
+   "genre": "simulation",
+   "subgenres": [],
+   "platforms": [
+    "PS5"
+   ],
+   "region": "IL",
+   "tier": "EXTRA",
+   "status": "ANNOUNCED_NOT_VERIFIED",
+   "confidence": "medium",
+   "source": {
+    "name": "PlayStation Blog - Game Catalog for December 2026",
+    "url": "https://blog.playstation.com/2026/12/09/playstation-plus-game-catalog-for-december-astro-bot-mass-effect-legendary-edition-dynasty-warriors-origins-and-more/",
+    "evidence": "announcement"
+   },
+   "description": "Listed in the official PlayStation Blog post of 2026-12-09 for the December Game Catalog (Extra and Premium). Availability date in the post: 2026-12-22 in the US, UK and Japan only; Israel is not mentioned. The post states that lineups may differ by region, so availability in Israel is not confirmed.",
+   "descriptionHe": "מופיע בפוסט הרשמי של PlayStation Blog מ-2026-12-09 על קטלוג המשחקים בדצמבר (Extra ו-Premium). תאריך הזמינות בפוסט: 2026-12-22 בארה\"ב, בריטניה ויפן בלבד; ישראל לא מוזכרת. הפוסט מציין שהרשימה עשויה להשתנות בין אזורים, ולכן הזמינות בישראל לא אושרה.",
+   "tags": []
+  },
+  {
+   "id": "death-stranding-2-on-the-beach",
+   "title": "Death Stranding 2: On the Beach",
+   "genre": "adventure",
+   "subgenres": [],
+   "platforms": [
+    "PS5"
+   ],
+   "region": "IL",
+   "tier": "EXTRA",
+   "status": "ANNOUNCED_NOT_VERIFIED",
+   "confidence": "medium",
+   "source": {
+    "name": "PlayStation Blog - Game Catalog for November 2026",
+    "url": "https://blog.playstation.com/2026/11/10/playstation-plus-game-catalog-for-november-death-stranding-2-on-the-beach-like-a-dragon-pirate-yakuza-in-hawaii-atomfall-dragon-quest-iii-hd-2d-remake-and-more/",
+    "evidence": "announcement"
+   },
+   "description": "Listed in the official PlayStation Blog post of 2026-11-10 for the November Game Catalog (Extra and Premium). Availability date in the post: 2026-11-17 (no regional exception stated). The post states that lineups may differ by region, so availability in Israel is not confirmed.",
+   "descriptionHe": "מופיע בפוסט הרשמי של PlayStation Blog מ-2026-11-10 על קטלוג המשחקים בנובמבר (Extra ו-Premium). תאריך הזמינות בפוסט: 2026-11-17 (ללא חריגה אזורית בהודעה). הפוסט מציין שהרשימה עשויה להשתנות בין אזורים, ולכן הזמינות בישראל לא אושרה.",
+   "tags": [],
+   "addedAt": "2026-11-17"
+  },
+  {
+   "id": "like-a-dragon-pirate-yakuza-in-hawaii",
+   "title": "Like a Dragon: Pirate Yakuza in Hawaii",
+   "genre": "action",
+   "subgenres": [],
+   "platforms": [
+    "PS5",
+    "PS4"
+   ],
+   "region": "IL",
+   "tier": "EXTRA",
+   "status": "ANNOUNCED_NOT_VERIFIED",
+   "confidence": "medium",
+   "source": {
+    "name": "PlayStation Blog - Game Catalog for November 2026",
+    "url": "https://blog.playstation.com/2026/11/10/playstation-plus-game-catalog-for-november-death-stranding-2-on-the-beach-like-a-dragon-pirate-yakuza-in-hawaii-atomfall-dragon-quest-iii-hd-2d-remake-and-more/",
+    "evidence": "announcement"
+   },
+   "description": "Listed in the official PlayStation Blog post of 2026-11-10 for the November Game Catalog (Extra and Premium). Availability date in the post: 2026-11-24 in the US, UK and Japan only; Israel is not mentioned. The post states that lineups may differ by region, so availability in Israel is not confirmed.",
+   "descriptionHe": "מופיע בפוסט הרשמי של PlayStation Blog מ-2026-11-10 על קטלוג המשחקים בנובמבר (Extra ו-Premium). תאריך הזמינות בפוסט: 2026-11-24 בארה\"ב, בריטניה ויפן בלבד; ישראל לא מוזכרת. הפוסט מציין שהרשימה עשויה להשתנות בין אזורים, ולכן הזמינות בישראל לא אושרה.",
+   "tags": []
+  },
+  {
+   "id": "atomfall",
+   "title": "Atomfall",
+   "genre": "action",
+   "subgenres": [],
+   "platforms": [
+    "PS5",
+    "PS4"
+   ],
+   "region": "IL",
+   "tier": "EXTRA",
+   "status": "ANNOUNCED_NOT_VERIFIED",
+   "confidence": "medium",
+   "source": {
+    "name": "PlayStation Blog - Game Catalog for November 2026",
+    "url": "https://blog.playstation.com/2026/11/10/playstation-plus-game-catalog-for-november-death-stranding-2-on-the-beach-like-a-dragon-pirate-yakuza-in-hawaii-atomfall-dragon-quest-iii-hd-2d-remake-and-more/",
+    "evidence": "announcement"
+   },
+   "description": "Listed in the official PlayStation Blog post of 2026-11-10 for the November Game Catalog (Extra and Premium). Availability date in the post: 2026-11-17 (no regional exception stated). The post states that lineups may differ by region, so availability in Israel is not confirmed.",
+   "descriptionHe": "מופיע בפוסט הרשמי של PlayStation Blog מ-2026-11-10 על קטלוג המשחקים בנובמבר (Extra ו-Premium). תאריך הזמינות בפוסט: 2026-11-17 (ללא חריגה אזורית בהודעה). הפוסט מציין שהרשימה עשויה להשתנות בין אזורים, ולכן הזמינות בישראל לא אושרה.",
+   "tags": [],
+   "addedAt": "2026-11-17"
+  },
+  {
+   "id": "dragon-quest-iii-hd-2d-remake",
+   "title": "Dragon Quest III HD-2D Remake",
+   "genre": "rpg",
+   "subgenres": [],
+   "platforms": [
+    "PS5"
+   ],
+   "region": "IL",
+   "tier": "EXTRA",
+   "status": "ANNOUNCED_NOT_VERIFIED",
+   "confidence": "medium",
+   "source": {
+    "name": "PlayStation Blog - Game Catalog for November 2026",
+    "url": "https://blog.playstation.com/2026/11/10/playstation-plus-game-catalog-for-november-death-stranding-2-on-the-beach-like-a-dragon-pirate-yakuza-in-hawaii-atomfall-dragon-quest-iii-hd-2d-remake-and-more/",
+    "evidence": "announcement"
+   },
+   "description": "Listed in the official PlayStation Blog post of 2026-11-10 for the November Game Catalog (Extra and Premium). Availability date in the post: 2026-11-17 (no regional exception stated). The post states that lineups may differ by region, so availability in Israel is not confirmed.",
+   "descriptionHe": "מופיע בפוסט הרשמי של PlayStation Blog מ-2026-11-10 על קטלוג המשחקים בנובמבר (Extra ו-Premium). תאריך הזמינות בפוסט: 2026-11-17 (ללא חריגה אזורית בהודעה). הפוסט מציין שהרשימה עשויה להשתנות בין אזורים, ולכן הזמינות בישראל לא אושרה.",
+   "tags": [],
+   "addedAt": "2026-11-17"
+  },
+  {
+   "id": "trepang2",
+   "title": "Trepang2",
+   "genre": "action",
+   "subgenres": [],
+   "platforms": [
+    "PS5"
+   ],
+   "region": "IL",
+   "tier": "EXTRA",
+   "status": "ANNOUNCED_NOT_VERIFIED",
+   "confidence": "medium",
+   "source": {
+    "name": "PlayStation Blog - Game Catalog for November 2026",
+    "url": "https://blog.playstation.com/2026/11/10/playstation-plus-game-catalog-for-november-death-stranding-2-on-the-beach-like-a-dragon-pirate-yakuza-in-hawaii-atomfall-dragon-quest-iii-hd-2d-remake-and-more/",
+    "evidence": "announcement"
+   },
+   "description": "Listed in the official PlayStation Blog post of 2026-11-10 for the November Game Catalog (Extra and Premium). Availability date in the post: 2026-11-24 in the US and UK only; Israel is not mentioned. The post states that lineups may differ by region, so availability in Israel is not confirmed.",
+   "descriptionHe": "מופיע בפוסט הרשמי של PlayStation Blog מ-2026-11-10 על קטלוג המשחקים בנובמבר (Extra ו-Premium). תאריך הזמינות בפוסט: 2026-11-24 בארה\"ב ובבריטניה בלבד; ישראל לא מוזכרת. הפוסט מציין שהרשימה עשויה להשתנות בין אזורים, ולכן הזמינות בישראל לא אושרה.",
+   "tags": []
+  },
+  {
+   "id": "motogp-26",
+   "title": "MotoGP 26",
+   "genre": "racing",
+   "subgenres": [],
+   "platforms": [
+    "PS5"
+   ],
+   "region": "IL",
+   "tier": "EXTRA",
+   "status": "ANNOUNCED_NOT_VERIFIED",
+   "confidence": "medium",
+   "source": {
+    "name": "PlayStation Blog - Game Catalog for November 2026",
+    "url": "https://blog.playstation.com/2026/11/10/playstation-plus-game-catalog-for-november-death-stranding-2-on-the-beach-like-a-dragon-pirate-yakuza-in-hawaii-atomfall-dragon-quest-iii-hd-2d-remake-and-more/",
+    "evidence": "announcement"
+   },
+   "description": "Listed in the official PlayStation Blog post of 2026-11-10 for the November Game Catalog (Extra and Premium). Availability date in the post: 2026-11-24 in the US and UK only; Israel is not mentioned. The post states that lineups may differ by region, so availability in Israel is not confirmed.",
+   "descriptionHe": "מופיע בפוסט הרשמי של PlayStation Blog מ-2026-11-10 על קטלוג המשחקים בנובמבר (Extra ו-Premium). תאריך הזמינות בפוסט: 2026-11-24 בארה\"ב ובבריטניה בלבד; ישראל לא מוזכרת. הפוסט מציין שהרשימה עשויה להשתנות בין אזורים, ולכן הזמינות בישראל לא אושרה.",
+   "tags": []
+  },
+  {
+   "id": "hell-let-loose",
+   "title": "Hell Let Loose",
+   "genre": "action",
+   "subgenres": [],
+   "platforms": [
+    "PS5"
+   ],
+   "region": "IL",
+   "tier": "EXTRA",
+   "status": "ANNOUNCED_NOT_VERIFIED",
+   "confidence": "medium",
+   "source": {
+    "name": "PlayStation Blog - Game Catalog for November 2026",
+    "url": "https://blog.playstation.com/2026/11/10/playstation-plus-game-catalog-for-november-death-stranding-2-on-the-beach-like-a-dragon-pirate-yakuza-in-hawaii-atomfall-dragon-quest-iii-hd-2d-remake-and-more/",
+    "evidence": "announcement"
+   },
+   "description": "Listed in the official PlayStation Blog post of 2026-11-10 for the November Game Catalog (Extra and Premium). Availability date in the post: 2026-11-11 in the US and UK (Japan a day later); Israel is not mentioned. The post states that lineups may differ by region, so availability in Israel is not confirmed.",
+   "descriptionHe": "מופיע בפוסט הרשמי של PlayStation Blog מ-2026-11-10 על קטלוג המשחקים בנובמבר (Extra ו-Premium). תאריך הזמינות בפוסט: 2026-11-11 בארה\"ב ובבריטניה (ביפן יום אחרי); ישראל לא מוזכרת. הפוסט מציין שהרשימה עשויה להשתנות בין אזורים, ולכן הזמינות בישראל לא אושרה.",
+   "tags": []
+  },
+  {
+   "id": "cricket-26-the-official-game-of-the-ashes",
+   "title": "Cricket 26 - The Official Game of the Ashes",
+   "genre": "sports",
+   "subgenres": [],
+   "platforms": [
+    "PS5",
+    "PS4"
+   ],
+   "region": "IL",
+   "tier": "EXTRA",
+   "status": "ANNOUNCED_NOT_VERIFIED",
+   "confidence": "medium",
+   "source": {
+    "name": "PlayStation Blog - Game Catalog for November 2026",
+    "url": "https://blog.playstation.com/2026/11/10/playstation-plus-game-catalog-for-november-death-stranding-2-on-the-beach-like-a-dragon-pirate-yakuza-in-hawaii-atomfall-dragon-quest-iii-hd-2d-remake-and-more/",
+    "evidence": "announcement"
+   },
+   "description": "Listed in the official PlayStation Blog post of 2026-11-10 for the November Game Catalog (Extra and Premium). Availability date in the post: 2026-11-24 in the US and UK only; Israel is not mentioned. The post states that lineups may differ by region, so availability in Israel is not confirmed.",
+   "descriptionHe": "מופיע בפוסט הרשמי של PlayStation Blog מ-2026-11-10 על קטלוג המשחקים בנובמבר (Extra ו-Premium). תאריך הזמינות בפוסט: 2026-11-24 בארה\"ב ובבריטניה בלבד; ישראל לא מוזכרת. הפוסט מציין שהרשימה עשויה להשתנות בין אזורים, ולכן הזמינות בישראל לא אושרה.",
+   "tags": []
+  },
+  {
+   "id": "mafia-the-old-country",
+   "title": "Mafia: The Old Country",
+   "genre": "action",
+   "subgenres": [],
+   "platforms": [
+    "PS5"
+   ],
+   "region": "IL",
+   "tier": "EXTRA",
+   "status": "ANNOUNCED_NOT_VERIFIED",
+   "confidence": "medium",
+   "source": {
+    "name": "PlayStation Blog - Game Catalog for October 2026",
+    "url": "https://blog.playstation.com/2026/10/14/playstation-plus-game-catalog-for-october-mafia-the-old-country-horizon-forbidden-west-mycopunk-and-more/",
+    "evidence": "announcement"
+   },
+   "description": "Listed in the official PlayStation Blog post of 2026-10-14 for the October Game Catalog (Extra and Premium). Availability date in the post: 2026-10-20 (no regional exception stated). The post states that lineups may differ by region, so availability in Israel is not confirmed.",
+   "descriptionHe": "מופיע בפוסט הרשמי של PlayStation Blog מ-2026-10-14 על קטלוג המשחקים באוקטובר (Extra ו-Premium). תאריך הזמינות בפוסט: 2026-10-20 (ללא חריגה אזורית בהודעה). הפוסט מציין שהרשימה עשויה להשתנות בין אזורים, ולכן הזמינות בישראל לא אושרה.",
+   "tags": [],
+   "addedAt": "2026-10-20"
+  },
+  {
+   "id": "horizon-forbidden-west",
+   "title": "Horizon Forbidden West",
+   "genre": "rpg",
+   "subgenres": [],
+   "platforms": [
+    "PS5",
+    "PS4"
+   ],
+   "region": "IL",
+   "tier": "EXTRA",
+   "status": "ANNOUNCED_NOT_VERIFIED",
+   "confidence": "medium",
+   "source": {
+    "name": "PlayStation Blog - Game Catalog for October 2026",
+    "url": "https://blog.playstation.com/2026/10/14/playstation-plus-game-catalog-for-october-mafia-the-old-country-horizon-forbidden-west-mycopunk-and-more/",
+    "evidence": "announcement"
+   },
+   "description": "Listed in the official PlayStation Blog post of 2026-10-14 for the October Game Catalog (Extra and Premium). Availability date in the post: 2026-10-20 (no regional exception stated). The post states that lineups may differ by region, so availability in Israel is not confirmed.",
+   "descriptionHe": "מופיע בפוסט הרשמי של PlayStation Blog מ-2026-10-14 על קטלוג המשחקים באוקטובר (Extra ו-Premium). תאריך הזמינות בפוסט: 2026-10-20 (ללא חריגה אזורית בהודעה). הפוסט מציין שהרשימה עשויה להשתנות בין אזורים, ולכן הזמינות בישראל לא אושרה.",
+   "tags": [],
+   "addedAt": "2026-10-20"
+  },
+  {
+   "id": "mycopunk",
+   "title": "Mycopunk",
+   "genre": "action",
+   "subgenres": [],
+   "platforms": [
+    "PS5"
+   ],
+   "region": "IL",
+   "tier": "EXTRA",
+   "status": "ANNOUNCED_NOT_VERIFIED",
+   "confidence": "medium",
+   "source": {
+    "name": "PlayStation Blog - Game Catalog for October 2026",
+    "url": "https://blog.playstation.com/2026/10/14/playstation-plus-game-catalog-for-october-mafia-the-old-country-horizon-forbidden-west-mycopunk-and-more/",
+    "evidence": "announcement"
+   },
+   "description": "Listed in the official PlayStation Blog post of 2026-10-14 for the October Game Catalog (Extra and Premium). Availability date in the post: 2026-10-20 (no regional exception stated). The post states that lineups may differ by region, so availability in Israel is not confirmed.",
+   "descriptionHe": "מופיע בפוסט הרשמי של PlayStation Blog מ-2026-10-14 על קטלוג המשחקים באוקטובר (Extra ו-Premium). תאריך הזמינות בפוסט: 2026-10-20 (ללא חריגה אזורית בהודעה). הפוסט מציין שהרשימה עשויה להשתנות בין אזורים, ולכן הזמינות בישראל לא אושרה.",
+   "tags": [],
+   "addedAt": "2026-10-20"
+  },
+  {
+   "id": "poppy-playtime-chapter-2",
+   "title": "Poppy Playtime: Chapter 2",
+   "genre": "horror",
+   "subgenres": [],
+   "platforms": [
+    "PS5",
+    "PS4"
+   ],
+   "region": "IL",
+   "tier": "EXTRA",
+   "status": "ANNOUNCED_NOT_VERIFIED",
+   "confidence": "medium",
+   "source": {
+    "name": "PlayStation Blog - Game Catalog for October 2026",
+    "url": "https://blog.playstation.com/2026/10/14/playstation-plus-game-catalog-for-october-mafia-the-old-country-horizon-forbidden-west-mycopunk-and-more/",
+    "evidence": "announcement"
+   },
+   "description": "Listed in the official PlayStation Blog post of 2026-10-14 for the October Game Catalog (Extra and Premium). Availability date in the post: 2026-10-27 in the US, UK and Japan only; Israel is not mentioned. The post states that lineups may differ by region, so availability in Israel is not confirmed.",
+   "descriptionHe": "מופיע בפוסט הרשמי של PlayStation Blog מ-2026-10-14 על קטלוג המשחקים באוקטובר (Extra ו-Premium). תאריך הזמינות בפוסט: 2026-10-27 בארה\"ב, בריטניה ויפן בלבד; ישראל לא מוזכרת. הפוסט מציין שהרשימה עשויה להשתנות בין אזורים, ולכן הזמינות בישראל לא אושרה.",
+   "tags": []
+  },
+  {
+   "id": "the-midnight-walk",
+   "title": "The Midnight Walk",
+   "genre": "horror",
+   "subgenres": [],
+   "platforms": [
+    "PS5"
+   ],
+   "region": "IL",
+   "tier": "EXTRA",
+   "status": "ANNOUNCED_NOT_VERIFIED",
+   "confidence": "medium",
+   "source": {
+    "name": "PlayStation Blog - Game Catalog for October 2026",
+    "url": "https://blog.playstation.com/2026/10/14/playstation-plus-game-catalog-for-october-mafia-the-old-country-horizon-forbidden-west-mycopunk-and-more/",
+    "evidence": "announcement"
+   },
+   "description": "Listed in the official PlayStation Blog post of 2026-10-14 for the October Game Catalog (Extra and Premium). Availability date in the post: 2026-10-14 in the US and UK (Japan a day later); Israel is not mentioned. The post states that lineups may differ by region, so availability in Israel is not confirmed.",
+   "descriptionHe": "מופיע בפוסט הרשמי של PlayStation Blog מ-2026-10-14 על קטלוג המשחקים באוקטובר (Extra ו-Premium). תאריך הזמינות בפוסט: 2026-10-14 בארה\"ב ובבריטניה (ביפן יום אחרי); ישראל לא מוזכרת. הפוסט מציין שהרשימה עשויה להשתנות בין אזורים, ולכן הזמינות בישראל לא אושרה.",
+   "tags": []
+  },
+  {
+   "id": "tales-of-arise-beyond-the-dawn-edition",
+   "title": "Tales of Arise - Beyond the Dawn Edition",
+   "genre": "rpg",
+   "subgenres": [],
+   "platforms": [
+    "PS5",
+    "PS4"
+   ],
+   "region": "IL",
+   "tier": "EXTRA",
+   "status": "ANNOUNCED_NOT_VERIFIED",
+   "confidence": "medium",
+   "source": {
+    "name": "PlayStation Blog - Game Catalog for October 2026",
+    "url": "https://blog.playstation.com/2026/10/14/playstation-plus-game-catalog-for-october-mafia-the-old-country-horizon-forbidden-west-mycopunk-and-more/",
+    "evidence": "announcement"
+   },
+   "description": "Listed in the official PlayStation Blog post of 2026-10-14 for the October Game Catalog (Extra and Premium). Availability date in the post: 2026-10-27 in the US, UK and Japan only; Israel is not mentioned. The post states that lineups may differ by region, so availability in Israel is not confirmed.",
+   "descriptionHe": "מופיע בפוסט הרשמי של PlayStation Blog מ-2026-10-14 על קטלוג המשחקים באוקטובר (Extra ו-Premium). תאריך הזמינות בפוסט: 2026-10-27 בארה\"ב, בריטניה ויפן בלבד; ישראל לא מוזכרת. הפוסט מציין שהרשימה עשויה להשתנות בין אזורים, ולכן הזמינות בישראל לא אושרה.",
+   "tags": []
+  },
+  {
+   "id": "monster-energy-supercross-25-the-official-video-game",
+   "title": "Monster Energy Supercross 25 - The Official Video Game",
+   "genre": "racing",
+   "subgenres": [],
+   "platforms": [
+    "PS5"
+   ],
+   "region": "IL",
+   "tier": "EXTRA",
+   "status": "ANNOUNCED_NOT_VERIFIED",
+   "confidence": "medium",
+   "source": {
+    "name": "PlayStation Blog - Game Catalog for October 2026",
+    "url": "https://blog.playstation.com/2026/10/14/playstation-plus-game-catalog-for-october-mafia-the-old-country-horizon-forbidden-west-mycopunk-and-more/",
+    "evidence": "announcement"
+   },
+   "description": "Listed in the official PlayStation Blog post of 2026-10-14 for the October Game Catalog (Extra and Premium). Availability date in the post: 2026-10-27 in the US, UK and Japan only; Israel is not mentioned. The post states that lineups may differ by region, so availability in Israel is not confirmed.",
+   "descriptionHe": "מופיע בפוסט הרשמי של PlayStation Blog מ-2026-10-14 על קטלוג המשחקים באוקטובר (Extra ו-Premium). תאריך הזמינות בפוסט: 2026-10-27 בארה\"ב, בריטניה ויפן בלבד; ישראל לא מוזכרת. הפוסט מציין שהרשימה עשויה להשתנות בין אזורים, ולכן הזמינות בישראל לא אושרה.",
+   "tags": []
+  },
+  {
+   "id": "runescape-dragonwilds",
+   "title": "RuneScape: Dragonwilds",
+   "genre": "rpg",
+   "subgenres": [],
+   "platforms": [
+    "PS5"
+   ],
+   "region": "IL",
+   "tier": "EXTRA",
+   "status": "ANNOUNCED_NOT_VERIFIED",
+   "confidence": "medium",
+   "source": {
+    "name": "PlayStation Blog - Game Catalog for September 2026",
+    "url": "https://blog.playstation.com/2026/09/09/playstation-plus-game-catalog-for-september-runescape-dragonwilds-wwe-2k26-ball-x-pit-date-everything-and-more/",
+    "evidence": "announcement"
+   },
+   "description": "Listed in the official PlayStation Blog post of 2026-09-09 for the September Game Catalog (Extra and Premium). Availability date in the post: 2026-09-15 (no regional exception stated). The post states that lineups may differ by region, so availability in Israel is not confirmed.",
+   "descriptionHe": "מופיע בפוסט הרשמי של PlayStation Blog מ-2026-09-09 על קטלוג המשחקים בספטמבר (Extra ו-Premium). תאריך הזמינות בפוסט: 2026-09-15 (ללא חריגה אזורית בהודעה). הפוסט מציין שהרשימה עשויה להשתנות בין אזורים, ולכן הזמינות בישראל לא אושרה.",
+   "tags": [],
+   "addedAt": "2026-09-15"
+  },
+  {
+   "id": "wwe-2k26",
+   "title": "WWE 2K26",
+   "genre": "sports",
+   "subgenres": [],
+   "platforms": [
+    "PS5"
+   ],
+   "region": "IL",
+   "tier": "EXTRA",
+   "status": "ANNOUNCED_NOT_VERIFIED",
+   "confidence": "medium",
+   "source": {
+    "name": "PlayStation Blog - Game Catalog for September 2026",
+    "url": "https://blog.playstation.com/2026/09/09/playstation-plus-game-catalog-for-september-runescape-dragonwilds-wwe-2k26-ball-x-pit-date-everything-and-more/",
+    "evidence": "announcement"
+   },
+   "description": "Listed in the official PlayStation Blog post of 2026-09-09 for the September Game Catalog (Extra and Premium). Availability date in the post: 2026-09-15 (no regional exception stated). The post states that lineups may differ by region, so availability in Israel is not confirmed.",
+   "descriptionHe": "מופיע בפוסט הרשמי של PlayStation Blog מ-2026-09-09 על קטלוג המשחקים בספטמבר (Extra ו-Premium). תאריך הזמינות בפוסט: 2026-09-15 (ללא חריגה אזורית בהודעה). הפוסט מציין שהרשימה עשויה להשתנות בין אזורים, ולכן הזמינות בישראל לא אושרה.",
+   "tags": [],
+   "addedAt": "2026-09-15"
+  },
+  {
+   "id": "ball-x-pit",
+   "title": "Ball x Pit",
+   "genre": "action",
+   "subgenres": [],
+   "platforms": [
+    "PS5"
+   ],
+   "region": "IL",
+   "tier": "EXTRA",
+   "status": "ANNOUNCED_NOT_VERIFIED",
+   "confidence": "medium",
+   "source": {
+    "name": "PlayStation Blog - Game Catalog for September 2026",
+    "url": "https://blog.playstation.com/2026/09/09/playstation-plus-game-catalog-for-september-runescape-dragonwilds-wwe-2k26-ball-x-pit-date-everything-and-more/",
+    "evidence": "announcement"
+   },
+   "description": "Listed in the official PlayStation Blog post of 2026-09-09 for the September Game Catalog (Extra and Premium). Availability date in the post: 2026-09-22 in the US, UK and Japan only; Israel is not mentioned. The post states that lineups may differ by region, so availability in Israel is not confirmed.",
+   "descriptionHe": "מופיע בפוסט הרשמי של PlayStation Blog מ-2026-09-09 על קטלוג המשחקים בספטמבר (Extra ו-Premium). תאריך הזמינות בפוסט: 2026-09-22 בארה\"ב, בריטניה ויפן בלבד; ישראל לא מוזכרת. הפוסט מציין שהרשימה עשויה להשתנות בין אזורים, ולכן הזמינות בישראל לא אושרה.",
+   "tags": []
+  },
+  {
+   "id": "date-everything",
+   "title": "Date Everything!",
+   "genre": "simulation",
+   "subgenres": [],
+   "platforms": [
+    "PS5"
+   ],
+   "region": "IL",
+   "tier": "EXTRA",
+   "status": "ANNOUNCED_NOT_VERIFIED",
+   "confidence": "medium",
+   "source": {
+    "name": "PlayStation Blog - Game Catalog for September 2026",
+    "url": "https://blog.playstation.com/2026/09/09/playstation-plus-game-catalog-for-september-runescape-dragonwilds-wwe-2k26-ball-x-pit-date-everything-and-more/",
+    "evidence": "announcement"
+   },
+   "description": "Listed in the official PlayStation Blog post of 2026-09-09 for the September Game Catalog (Extra and Premium). Availability date in the post: 2026-09-09 in the US and UK (Japan a day later); Israel is not mentioned. The post states that lineups may differ by region, so availability in Israel is not confirmed.",
+   "descriptionHe": "מופיע בפוסט הרשמי של PlayStation Blog מ-2026-09-09 על קטלוג המשחקים בספטמבר (Extra ו-Premium). תאריך הזמינות בפוסט: 2026-09-09 בארה\"ב ובבריטניה (ביפן יום אחרי); ישראל לא מוזכרת. הפוסט מציין שהרשימה עשויה להשתנות בין אזורים, ולכן הזמינות בישראל לא אושרה.",
+   "tags": []
+  },
+  {
+   "id": "slitterhead",
+   "title": "Slitterhead",
+   "genre": "horror",
+   "subgenres": [],
+   "platforms": [
+    "PS5",
+    "PS4"
+   ],
+   "region": "IL",
+   "tier": "EXTRA",
+   "status": "ANNOUNCED_NOT_VERIFIED",
+   "confidence": "medium",
+   "source": {
+    "name": "PlayStation Blog - Game Catalog for September 2026",
+    "url": "https://blog.playstation.com/2026/09/09/playstation-plus-game-catalog-for-september-runescape-dragonwilds-wwe-2k26-ball-x-pit-date-everything-and-more/",
+    "evidence": "announcement"
+   },
+   "description": "Listed in the official PlayStation Blog post of 2026-09-09 for the September Game Catalog (Extra and Premium). Availability date in the post: 2026-09-22 in the US, UK and Japan only; Israel is not mentioned. The post states that lineups may differ by region, so availability in Israel is not confirmed.",
+   "descriptionHe": "מופיע בפוסט הרשמי של PlayStation Blog מ-2026-09-09 על קטלוג המשחקים בספטמבר (Extra ו-Premium). תאריך הזמינות בפוסט: 2026-09-22 בארה\"ב, בריטניה ויפן בלבד; ישראל לא מוזכרת. הפוסט מציין שהרשימה עשויה להשתנות בין אזורים, ולכן הזמינות בישראל לא אושרה.",
+   "tags": []
+  },
+  {
+   "id": "ninja-gaiden-ragebound",
+   "title": "Ninja Gaiden: Ragebound",
+   "genre": "platformer",
+   "subgenres": [],
+   "platforms": [
+    "PS5",
+    "PS4"
+   ],
+   "region": "IL",
+   "tier": "EXTRA",
+   "status": "ANNOUNCED_NOT_VERIFIED",
+   "confidence": "medium",
+   "source": {
+    "name": "PlayStation Blog - Game Catalog for September 2026",
+    "url": "https://blog.playstation.com/2026/09/09/playstation-plus-game-catalog-for-september-runescape-dragonwilds-wwe-2k26-ball-x-pit-date-everything-and-more/",
+    "evidence": "announcement"
+   },
+   "description": "Listed in the official PlayStation Blog post of 2026-09-09 for the September Game Catalog (Extra and Premium). Availability date in the post: 2026-09-29 in the US, UK and Japan only; Israel is not mentioned. The post states that lineups may differ by region, so availability in Israel is not confirmed.",
+   "descriptionHe": "מופיע בפוסט הרשמי של PlayStation Blog מ-2026-09-09 על קטלוג המשחקים בספטמבר (Extra ו-Premium). תאריך הזמינות בפוסט: 2026-09-29 בארה\"ב, בריטניה ויפן בלבד; ישראל לא מוזכרת. הפוסט מציין שהרשימה עשויה להשתנות בין אזורים, ולכן הזמינות בישראל לא אושרה.",
+   "tags": []
+  },
+  {
+   "id": "dungeons-of-hinterberg",
+   "title": "Dungeons of Hinterberg",
+   "genre": "adventure",
+   "subgenres": [],
+   "platforms": [
+    "PS5",
+    "PS4"
+   ],
+   "region": "IL",
+   "tier": "EXTRA",
+   "status": "ANNOUNCED_NOT_VERIFIED",
+   "confidence": "medium",
+   "source": {
+    "name": "PlayStation Blog - Game Catalog for September 2026",
+    "url": "https://blog.playstation.com/2026/09/09/playstation-plus-game-catalog-for-september-runescape-dragonwilds-wwe-2k26-ball-x-pit-date-everything-and-more/",
+    "evidence": "announcement"
+   },
+   "description": "Listed in the official PlayStation Blog post of 2026-09-09 for the September Game Catalog (Extra and Premium). Availability date in the post: 2026-09-29 in the US, UK and Japan only; Israel is not mentioned. The post states that lineups may differ by region, so availability in Israel is not confirmed.",
+   "descriptionHe": "מופיע בפוסט הרשמי של PlayStation Blog מ-2026-09-09 על קטלוג המשחקים בספטמבר (Extra ו-Premium). תאריך הזמינות בפוסט: 2026-09-29 בארה\"ב, בריטניה ויפן בלבד; ישראל לא מוזכרת. הפוסט מציין שהרשימה עשויה להשתנות בין אזורים, ולכן הזמינות בישראל לא אושרה.",
+   "tags": []
+  },
+  {
+   "id": "sniper-elite-resistance",
+   "title": "Sniper Elite: Resistance",
+   "genre": "action",
+   "subgenres": [],
+   "platforms": [
+    "PS5",
+    "PS4"
+   ],
+   "region": "IL",
+   "tier": "EXTRA",
+   "status": "ANNOUNCED_NOT_VERIFIED",
+   "confidence": "medium",
+   "source": {
+    "name": "PlayStation Blog - Game Catalog for September 2026",
+    "url": "https://blog.playstation.com/2026/09/09/playstation-plus-game-catalog-for-september-runescape-dragonwilds-wwe-2k26-ball-x-pit-date-everything-and-more/",
+    "evidence": "announcement"
+   },
+   "description": "Listed in the official PlayStation Blog post of 2026-09-09 for the September Game Catalog (Extra and Premium). Availability date in the post: 2026-09-29 in the US, UK and Japan only; Israel is not mentioned. The post states that lineups may differ by region, so availability in Israel is not confirmed.",
+   "descriptionHe": "מופיע בפוסט הרשמי של PlayStation Blog מ-2026-09-09 על קטלוג המשחקים בספטמבר (Extra ו-Premium). תאריך הזמינות בפוסט: 2026-09-29 בארה\"ב, בריטניה ויפן בלבד; ישראל לא מוזכרת. הפוסט מציין שהרשימה עשויה להשתנות בין אזורים, ולכן הזמינות בישראל לא אושרה.",
+   "tags": []
+  },
+  {
+   "id": "helldivers-2",
+   "title": "Helldivers 2",
+   "genre": "action",
+   "subgenres": [],
+   "platforms": [
+    "PS5"
+   ],
+   "region": "IL",
+   "tier": "EXTRA",
+   "status": "ANNOUNCED_NOT_VERIFIED",
+   "confidence": "medium",
+   "source": {
+    "name": "PlayStation Blog - Game Catalog for August 2026",
+    "url": "https://blog.playstation.com/2026/08/12/playstation-plus-game-catalog-for-august-helldivers-2-kingdom-come-deliverance-ii-vampire-survivors-hell-is-us-and-more/",
+    "evidence": "announcement"
+   },
+   "description": "Listed in the official PlayStation Blog post of 2026-08-12 for the August Game Catalog (Extra and Premium). Availability date in the post: 2026-08-12 (no regional exception stated). The post states that lineups may differ by region, so availability in Israel is not confirmed.",
+   "descriptionHe": "מופיע בפוסט הרשמי של PlayStation Blog מ-2026-08-12 על קטלוג המשחקים באוגוסט (Extra ו-Premium). תאריך הזמינות בפוסט: 2026-08-12 (ללא חריגה אזורית בהודעה). הפוסט מציין שהרשימה עשויה להשתנות בין אזורים, ולכן הזמינות בישראל לא אושרה.",
+   "tags": [],
+   "addedAt": "2026-08-12"
+  },
+  {
+   "id": "kingdom-come-deliverance-ii",
+   "title": "Kingdom Come: Deliverance II",
+   "genre": "rpg",
+   "subgenres": [],
+   "platforms": [
+    "PS5"
+   ],
+   "region": "IL",
+   "tier": "EXTRA",
+   "status": "ANNOUNCED_NOT_VERIFIED",
+   "confidence": "medium",
+   "source": {
+    "name": "PlayStation Blog - Game Catalog for August 2026",
+    "url": "https://blog.playstation.com/2026/08/12/playstation-plus-game-catalog-for-august-helldivers-2-kingdom-come-deliverance-ii-vampire-survivors-hell-is-us-and-more/",
+    "evidence": "announcement"
+   },
+   "description": "Listed in the official PlayStation Blog post of 2026-08-12 for the August Game Catalog (Extra and Premium). Availability date in the post: 2026-08-18 (no regional exception stated). The post states that lineups may differ by region, so availability in Israel is not confirmed.",
+   "descriptionHe": "מופיע בפוסט הרשמי של PlayStation Blog מ-2026-08-12 על קטלוג המשחקים באוגוסט (Extra ו-Premium). תאריך הזמינות בפוסט: 2026-08-18 (ללא חריגה אזורית בהודעה). הפוסט מציין שהרשימה עשויה להשתנות בין אזורים, ולכן הזמינות בישראל לא אושרה.",
+   "tags": [],
+   "addedAt": "2026-08-18"
+  },
+  {
+   "id": "vampire-survivors",
+   "title": "Vampire Survivors",
+   "genre": "action",
+   "subgenres": [],
+   "platforms": [
+    "PS5",
+    "PS4"
+   ],
+   "region": "IL",
+   "tier": "EXTRA",
+   "status": "ANNOUNCED_NOT_VERIFIED",
+   "confidence": "medium",
+   "source": {
+    "name": "PlayStation Blog - Game Catalog for August 2026",
+    "url": "https://blog.playstation.com/2026/08/12/playstation-plus-game-catalog-for-august-helldivers-2-kingdom-come-deliverance-ii-vampire-survivors-hell-is-us-and-more/",
+    "evidence": "announcement"
+   },
+   "description": "Listed in the official PlayStation Blog post of 2026-08-12 for the August Game Catalog (Extra and Premium). Availability date in the post: 2026-08-18 (no regional exception stated). The post states that lineups may differ by region, so availability in Israel is not confirmed.",
+   "descriptionHe": "מופיע בפוסט הרשמי של PlayStation Blog מ-2026-08-12 על קטלוג המשחקים באוגוסט (Extra ו-Premium). תאריך הזמינות בפוסט: 2026-08-18 (ללא חריגה אזורית בהודעה). הפוסט מציין שהרשימה עשויה להשתנות בין אזורים, ולכן הזמינות בישראל לא אושרה.",
+   "tags": [],
+   "addedAt": "2026-08-18"
+  },
+  {
+   "id": "hell-is-us",
+   "title": "Hell is Us",
+   "genre": "adventure",
+   "subgenres": [],
+   "platforms": [
+    "PS5"
+   ],
+   "region": "IL",
+   "tier": "EXTRA",
+   "status": "ANNOUNCED_NOT_VERIFIED",
+   "confidence": "medium",
+   "source": {
+    "name": "PlayStation Blog - Game Catalog for August 2026",
+    "url": "https://blog.playstation.com/2026/08/12/playstation-plus-game-catalog-for-august-helldivers-2-kingdom-come-deliverance-ii-vampire-survivors-hell-is-us-and-more/",
+    "evidence": "announcement"
+   },
+   "description": "Listed in the official PlayStation Blog post of 2026-08-12 for the August Game Catalog (Extra and Premium). Availability date in the post: 2026-08-25 in the US, UK and Japan only; Israel is not mentioned. The post states that lineups may differ by region, so availability in Israel is not confirmed.",
+   "descriptionHe": "מופיע בפוסט הרשמי של PlayStation Blog מ-2026-08-12 על קטלוג המשחקים באוגוסט (Extra ו-Premium). תאריך הזמינות בפוסט: 2026-08-25 בארה\"ב, בריטניה ויפן בלבד; ישראל לא מוזכרת. הפוסט מציין שהרשימה עשויה להשתנות בין אזורים, ולכן הזמינות בישראל לא אושרה.",
+   "tags": []
+  },
+  {
+   "id": "umamusume-pretty-derby-party-dash",
+   "title": "Umamusume Pretty Derby - Party Dash",
+   "genre": "racing",
+   "subgenres": [],
+   "platforms": [
+    "PS4"
+   ],
+   "region": "IL",
+   "tier": "EXTRA",
+   "status": "ANNOUNCED_NOT_VERIFIED",
+   "confidence": "medium",
+   "source": {
+    "name": "PlayStation Blog - Game Catalog for August 2026",
+    "url": "https://blog.playstation.com/2026/08/12/playstation-plus-game-catalog-for-august-helldivers-2-kingdom-come-deliverance-ii-vampire-survivors-hell-is-us-and-more/",
+    "evidence": "announcement"
+   },
+   "description": "Listed in the official PlayStation Blog post of 2026-08-12 for the August Game Catalog (Extra and Premium). Availability date in the post: 2026-08-25 in the US, UK and Japan only; Israel is not mentioned. The post states that lineups may differ by region, so availability in Israel is not confirmed.",
+   "descriptionHe": "מופיע בפוסט הרשמי של PlayStation Blog מ-2026-08-12 על קטלוג המשחקים באוגוסט (Extra ו-Premium). תאריך הזמינות בפוסט: 2026-08-25 בארה\"ב, בריטניה ויפן בלבד; ישראל לא מוזכרת. הפוסט מציין שהרשימה עשויה להשתנות בין אזורים, ולכן הזמינות בישראל לא אושרה.",
+   "tags": []
+  },
+  {
+   "id": "two-point-museum",
+   "title": "Two Point Museum",
+   "genre": "simulation",
+   "subgenres": [],
+   "platforms": [
+    "PS5"
+   ],
+   "region": "IL",
+   "tier": "EXTRA",
+   "status": "ANNOUNCED_NOT_VERIFIED",
+   "confidence": "medium",
+   "source": {
+    "name": "PlayStation Blog - Game Catalog for August 2026",
+    "url": "https://blog.playstation.com/2026/08/12/playstation-plus-game-catalog-for-august-helldivers-2-kingdom-come-deliverance-ii-vampire-survivors-hell-is-us-and-more/",
+    "evidence": "announcement"
+   },
+   "description": "Listed in the official PlayStation Blog post of 2026-08-12 for the August Game Catalog (Extra and Premium). Availability date in the post: 2026-08-25 in the US, UK and Japan only; Israel is not mentioned. The post states that lineups may differ by region, so availability in Israel is not confirmed.",
+   "descriptionHe": "מופיע בפוסט הרשמי של PlayStation Blog מ-2026-08-12 על קטלוג המשחקים באוגוסט (Extra ו-Premium). תאריך הזמינות בפוסט: 2026-08-25 בארה\"ב, בריטניה ויפן בלבד; ישראל לא מוזכרת. הפוסט מציין שהרשימה עשויה להשתנות בין אזורים, ולכן הזמינות בישראל לא אושרה.",
+   "tags": []
+  },
+  {
+   "id": "metro-exodus",
+   "title": "Metro Exodus",
+   "genre": "action",
+   "subgenres": [],
+   "platforms": [
+    "PS5",
+    "PS4"
+   ],
+   "region": "IL",
+   "tier": "EXTRA",
+   "status": "ANNOUNCED_NOT_VERIFIED",
+   "confidence": "medium",
+   "source": {
+    "name": "PlayStation Blog - Game Catalog for August 2026",
+    "url": "https://blog.playstation.com/2026/08/12/playstation-plus-game-catalog-for-august-helldivers-2-kingdom-come-deliverance-ii-vampire-survivors-hell-is-us-and-more/",
+    "evidence": "announcement"
+   },
+   "description": "Listed in the official PlayStation Blog post of 2026-08-12 for the August Game Catalog (Extra and Premium). Availability date in the post: 2026-08-25 in the US, UK and Japan only; Israel is not mentioned. The post states that lineups may differ by region, so availability in Israel is not confirmed.",
+   "descriptionHe": "מופיע בפוסט הרשמי של PlayStation Blog מ-2026-08-12 על קטלוג המשחקים באוגוסט (Extra ו-Premium). תאריך הזמינות בפוסט: 2026-08-25 בארה\"ב, בריטניה ויפן בלבד; ישראל לא מוזכרת. הפוסט מציין שהרשימה עשויה להשתנות בין אזורים, ולכן הזמינות בישראל לא אושרה.",
+   "tags": []
+  },
+  {
+   "id": "dying-light-2",
+   "title": "Dying Light 2",
+   "genre": "action",
+   "subgenres": [],
+   "platforms": [
+    "PS5",
+    "PS4"
+   ],
+   "region": "IL",
+   "tier": "EXTRA",
+   "status": "ANNOUNCED_NOT_VERIFIED",
+   "confidence": "medium",
+   "source": {
+    "name": "PlayStation Blog - Game Catalog for August 2026",
+    "url": "https://blog.playstation.com/2026/08/12/playstation-plus-game-catalog-for-august-helldivers-2-kingdom-come-deliverance-ii-vampire-survivors-hell-is-us-and-more/",
+    "evidence": "announcement"
+   },
+   "description": "Listed in the official PlayStation Blog post of 2026-08-12 for the August Game Catalog (Extra and Premium). Availability date in the post: 2026-08-25 in the US, UK and Japan only; Israel is not mentioned. The post states that lineups may differ by region, so availability in Israel is not confirmed.",
+   "descriptionHe": "מופיע בפוסט הרשמי של PlayStation Blog מ-2026-08-12 על קטלוג המשחקים באוגוסט (Extra ו-Premium). תאריך הזמינות בפוסט: 2026-08-25 בארה\"ב, בריטניה ויפן בלבד; ישראל לא מוזכרת. הפוסט מציין שהרשימה עשויה להשתנות בין אזורים, ולכן הזמינות בישראל לא אושרה.",
+   "tags": []
+  }
+ ]
+}

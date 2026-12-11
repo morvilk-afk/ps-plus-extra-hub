@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="he" dir="rtl" data-theme="navy">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="theme-color" content="#07152F" />
+    <meta name="description" content="PS PLUS EXTRA HUB - Every PlayStation Plus Extra game. One place." />
+    <meta name="referrer" content="strict-origin-when-cross-origin" />
+    <link rel="icon" type="image/svg+xml" href="icons/favicon.svg" />
+    <link rel="apple-touch-icon" href="icons/apple-touch-icon.png" />
+    <title>PS PLUS EXTRA HUB</title>
+    <style>
+      /* Instant splash while JS loads (matches the manifest colours). */
+      #splash{position:fixed;inset:0;display:grid;place-items:center;background:#07152F;color:#fff;font-family:system-ui,sans-serif;z-index:9999}
+      #splash div{text-align:center}
+      #splash b{display:block;font-size:22px;letter-spacing:.12em}
+      #splash span{color:#5BC8FF;font-size:13px}
+    </style>
+  </head>
+  <body>
+    <div id="splash"><div><b>PS PLUS EXTRA HUB</b><span>Every PlayStation Plus Extra game. One place.</span></div></div>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
